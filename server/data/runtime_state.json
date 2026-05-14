@@ -1,0 +1,145 @@
+{
+  "devices": [
+    {
+      "id": "sp-01",
+      "name": "Security Point 01",
+      "device_type": "security_point",
+      "ip": "192.168.1.1",
+      "port": null,
+      "operante": true,
+      "packets_in": 0,
+      "packets_out": 0,
+      "last_seen": null,
+      "last_error": null
+    },
+    {
+      "id": "sp-02",
+      "name": "Security Point 02",
+      "device_type": "security_point",
+      "ip": "192.168.0.2",
+      "port": null,
+      "operante": false,
+      "packets_in": 0,
+      "packets_out": 0,
+      "last_seen": null,
+      "last_error": null
+    },
+    {
+      "id": "sp-03",
+      "name": "Security Point 03",
+      "device_type": "security_point",
+      "ip": "192.168.0.3",
+      "port": null,
+      "operante": false,
+      "packets_in": 0,
+      "packets_out": 0,
+      "last_seen": null,
+      "last_error": null
+    },
+    {
+      "id": "sp-04",
+      "name": "Security Point 04",
+      "device_type": "security_point",
+      "ip": "192.168.0.4",
+      "port": null,
+      "operante": false,
+      "packets_in": 0,
+      "packets_out": 0,
+      "last_seen": null,
+      "last_error": null
+    },
+    {
+      "id": "clp-01",
+      "name": "CLP 01",
+      "device_type": "clp",
+      "ip": "127.0.0.1",
+      "port": 5020,
+      "operante": true,
+      "packets_in": 0,
+      "packets_out": 0,
+      "last_seen": null,
+      "last_error": null
+    },
+    {
+      "id": "clp-02",
+      "name": "CLP 02",
+      "device_type": "clp",
+      "ip": "192.168.0.7",
+      "port": 502,
+      "operante": false,
+      "packets_in": 0,
+      "packets_out": 0,
+      "last_seen": null,
+      "last_error": null
+    },
+    {
+      "id": "clp-03",
+      "name": "CLP 03",
+      "device_type": "clp",
+      "ip": "192.168.0.8",
+      "port": 502,
+      "operante": false,
+      "packets_in": 0,
+      "packets_out": 0,
+      "last_seen": null,
+      "last_error": null
+    },
+    {
+      "id": "clp-04",
+      "name": "CLP 04",
+      "device_type": "clp",
+      "ip": "192.168.0.9",
+      "port": 502,
+      "operante": false,
+      "packets_in": 0,
+      "packets_out": 0,
+      "last_seen": null,
+      "last_error": null
+    }
+  ],
+  "modbus_siren": {
+    "unit_id": 1,
+    "coil_address": 0,
+    "inverted_logic": true
+  },
+  "network": {
+    "secure_point_ip": "192.168.1.1",
+    "server_ip": "192.168.0.254",
+    "clp_ip": "127.0.0.1",
+    "modbus_port": 5020
+  },
+  "clp_configs": {
+    "clp-01": {
+      "name": "CLP 01",
+      "ip": "127.0.0.1",
+      "mask": "",
+      "gateway": "",
+      "modbus_port": 5020,
+      "zones": "1,2"
+    },
+    "clp-02": {
+      "name": "CLP 02",
+      "ip": "192.168.0.7",
+      "mask": "255.255.255.0",
+      "gateway": "192.168.0.254",
+      "modbus_port": 502,
+      "zones": "3,4"
+    },
+    "clp-03": {
+      "name": "CLP 03",
+      "ip": "192.168.0.8",
+      "mask": "255.255.255.0",
+      "gateway": "192.168.0.254",
+      "modbus_port": 502,
+      "zones": "5,6"
+    },
+    "clp-04": {
+      "name": "CLP 04",
+      "ip": "192.168.0.9",
+      "mask": "255.255.255.0",
+      "gateway": "192.168.0.254",
+      "modbus_port": 502,
+      "zones": "7,8"
+    }
+  }
+}
